@@ -1,0 +1,1 @@
+Queries a SQLite database of port-forwarding rsync snapshots in constant memory and formats rows directly as a Markdown table.
