@@ -1,0 +1,9 @@
+# fwd-snap-table (drake-pilot) local ignores
+tmp/
+.pytest_cache/
+.vscode/
+coverage/
+.direnv/
+.env.local
+*.log
+.DS_Store
